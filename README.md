@@ -49,7 +49,7 @@ the buyer questions you care about, and produces:
 
 ## The paid edition
 
-**GEO Checkup** ([Agensi listing](https://www.agensi.io/skills/chatgpt-seo-audit-get-your-page-cited-by-ai-search)) is the CLI by the same creator, WinSoftLabs. It automates the same audit from a
+**GEO Checkup** ([Agensi listing](https://www.agensi.io/r/WINSOFTLABS30?to=/skills/chatgpt-seo-audit-get-your-page-cited-by-ai-search)) is the CLI by the same creator, WinSoftLabs. It automates the same audit from a
 saved HTML file: it validates every JSON-LD block with a real parser, computes keyword
 coverage for each supplied question, checks the metadata and trust signals, and prints
 the 0–100 score with the three fix snippets. Offline, zero runtime dependencies, one
